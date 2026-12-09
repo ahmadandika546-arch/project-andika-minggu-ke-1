@@ -10,6 +10,8 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import com.juaracoding.oop.LoginPage;
+
 public class BankTransferValidator {
 
     private static final Pattern TRANSFER_PATTERN = Pattern.compile(

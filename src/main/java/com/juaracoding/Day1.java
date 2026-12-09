@@ -23,5 +23,6 @@ public class Day1 {
 
         int remainder = 10 % 3; // 1
         System.out.println(remainder);
+
     }
 }
